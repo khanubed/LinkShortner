@@ -1,0 +1,170 @@
+:root {
+      --bg: #121212;
+      --card-bg: #1e1e1e;
+      --text: #f0f0f0;
+      --accent: #00bcd4;
+      --input-bg: #2c2c2c;
+      --border: #333;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+    h1 {
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      font-size: 2.2rem;
+      text-align: center;
+    }
+
+    .dlt-form{
+      box-shadow: 0 0 0px #00000070;display: flex ;justify-content: center ; padding:0 ; margin: 0 ;
+      width: auto;
+    }
+
+    h1{
+      display: block;
+    }
+
+    .nav{
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+      padding-left:10% ;
+      padding-right:10% ;
+    }
+
+    form {
+      background: var(--card-bg);
+      padding: 1.8rem 2rem;
+      border-radius: 14px;
+      box-shadow: 0 0 12px #00000070;
+      margin-bottom: 2.5rem;
+      width: 100%;
+      max-width: 500px;
+      transition: all 0.3s ease;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.6rem;
+      font-size: 1.1rem;
+    }
+    input[type="url"] {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      margin-bottom: 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 1rem;
+      transition: border 0.2s ease;
+    }
+    input[type="url"]:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+    button {
+      padding: 0.7rem 1.4rem;
+      border: none;
+      border-radius: 10px;
+      background-color: var(--accent);
+      color: #000;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    button:hover {
+      background-color: #03acc1;
+    }
+    table {
+      width: 100%;
+      max-width: 950px;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      background: var(--card-bg);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 0 10px #00000050;
+      text-align: center;
+    }
+    th, td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    th {
+      background-color: #222;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    td a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    td a:hover {
+      color: #00e0ff;
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      table, thead, tbody, th, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        margin-bottom: 1rem;
+        background: var(--card-bg);
+        border-radius: 10px;
+        box-shadow: 0 0 6px #00000050;
+        padding: 0.5rem 1rem;
+      }
+      td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid var(--border);
+        padding: 0.8rem;
+        text-align: left;
+      }
+      td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #aaa;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        margin-right: 1rem;
+      }
+      .logout{
+        padding: 0.3rem 0.6rem;
+        border: none;
+        border-radius: 5px;
+        background-color: var(--accent);
+        color: #000;
+        font-weight: 600;
+        font-size: 0.8rem;
+      }
+
+      h1{
+        font-size: larger;
+        margin-bottom: 5%;
+      }
+      .nav{
+        padding-left: 0%;
+        padding-right: 0%;
+      }
+      
+    }

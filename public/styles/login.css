@@ -1,0 +1,91 @@
+:root {
+  --bg: #121212;
+  --card-bg: #1e1e1e;
+  --text: #f0f0f0;
+  --accent: #00bcd4;
+  --input-bg: #2c2c2c;
+  --border: #333;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 2rem;
+}
+.login-container {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 0 12px #00000070;
+}
+h1 {
+  text-align: center;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+input {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--accent);
+  color: #000;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+button:hover {
+  background-color: #03acc1;
+}
+.signup-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.signup-link a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.signup-link a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 500px) {
+  .login-container {
+    padding: 1.5rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}
